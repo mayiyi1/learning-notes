@@ -34,10 +34,14 @@ learning-notes/
 
 | 目录 | 内容 | 状态 |
 | --- | --- | --- |
-| [`notes/tech`](notes/tech) | 技术、编程、工具 | 建设ing |
-| [`notes/reading`](notes/reading) | 读书与文章笔记 | 建设ing |
-| [`notes/misc`](notes/misc) | 杂项思考与方法论 | 建设ing |
-| [`resources`](resources) | 优质资源收藏 | 建设ing |
+| [`notes/tech`](notes/tech) | 技术、编程、工具 | 2 篇笔记 |
+| [`notes/reading`](notes/reading) | 读书与文章笔记 | 待补充 |
+| [`notes/misc`](notes/misc) | 杂项思考与方法论 | 1 篇笔记 |
+| [`resources`](resources) | 优质资源收藏 | 待补充 |
+
+## 最近更新
+
+- 2026-12-17：首批 3 篇笔记上线（GitHub 权限实战、Git 命令速查、知识管理法）
 
 ---
 
